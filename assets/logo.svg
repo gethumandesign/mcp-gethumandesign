@@ -1,0 +1,11 @@
+<svg viewBox="4 5 24 24" xmlns="http://www.w3.org/2000/svg" fill="none">
+  <defs>
+    <mask id="lm">
+      <rect width="40" height="40" fill="white"/>
+      <circle cx="16" cy="13" r="1.9" fill="black"/>
+      <circle cx="16" cy="18.4" r="1.9" fill="black"/>
+      <rect x="15.525" y="13" width="0.95" height="5.4" fill="black"/>
+    </mask>
+  </defs>
+  <path d="M 9,9 L 23,9 Q 26,9 24.3,12 L 17.7,23.6 Q 16,26.6 14.3,23.6 L 7.7,12 Q 6,9 9,9 Z" fill="#C4622D" mask="url(#lm)"/>
+</svg>

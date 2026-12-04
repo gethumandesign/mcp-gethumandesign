@@ -1,4 +1,8 @@
-# Human Design MCP Server
+<p align="center">
+  <img src="assets/logo.svg" width="72" alt="gethumandesign logo">
+</p>
+
+<h1 align="center">Human Design MCP Server</h1>
 
 The hosted MCP server of [gethumandesign](https://www.gethumandesign.com). It
 lets an AI assistant calculate Human Design bodygraph charts from birth data,
@@ -6,8 +10,13 @@ keep the people you care about in your account, compare two charts, read a
 group as a Penta, and read today's transits and your life cycles against your
 chart.
 
-This repository holds this README only. The server is hosted; there is nothing
+This repository holds this README and its images only. The server is hosted; there is nothing
 to install or run. Full guide: [gethumandesign.com/mcp-docs](https://www.gethumandesign.com/mcp-docs/).
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/bodygraph-card-dark.webp">
+  <img src="assets/bodygraph-card-light.webp" alt="A bodygraph card in an AI chat: the chart with its type, authority, profile, definition, circuitry and cross" width="720">
+</picture>
 
 - **Endpoint:** `https://api.gethumandesign.com/mcp`
 - **Transport:** Streamable HTTP
